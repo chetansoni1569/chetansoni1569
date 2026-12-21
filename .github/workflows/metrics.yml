@@ -2,7 +2,7 @@ name: Generate GitHub Metrics
 
 on:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "20 0 * * *"
   workflow_dispatch:
   push:
     branches:
@@ -13,7 +13,7 @@ on:
       - "generated/**"
 
 concurrency:
-  group: profile-metrics
+  group: profile-content-updates
   cancel-in-progress: false
 
 jobs:
