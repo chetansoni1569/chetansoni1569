@@ -16,7 +16,6 @@
   <img src="https://img.shields.io/badge/B.Tech_CSE_(AI_%26_ML)-0D1117?style=for-the-badge&logo=academia&logoColor=22D3EE&labelColor=1E1B4B" alt="B.Tech CSE AI & ML"/>
   <img src="https://img.shields.io/badge/Generative_AI_%26_RAG-0D1117?style=for-the-badge&logo=openai&logoColor=A855F7&labelColor=1E1B4B" alt="Generative AI and RAG"/>
   <img src="https://img.shields.io/badge/Full--Stack_Developer-0D1117?style=for-the-badge&logo=react&logoColor=3B82F6&labelColor=1E1B4B" alt="Full-Stack Developer"/>
-  <img src="https://img.shields.io/badge/Meshery_Contributor-Dec_2026-0D1117?style=for-the-badge&logo=meshery&logoColor=00B39F&labelColor=1E1B4B" alt="Meshery Contributor"/>
 </p>
 
 <!-- Quick Section Navigation -->
@@ -27,7 +26,7 @@
   <a href="#-github-contribution-visualisation"><code>Contributions</code></a> &nbsp;&bull;&nbsp;
   <a href="#-github-statistics"><code>Stats</code></a> &nbsp;&bull;&nbsp;
   <a href="#-open-source-contributions"><code>Open Source</code></a> &nbsp;&bull;&nbsp;
-  <a href="#-coding-profiles"><code>LeetCode</code></a> &nbsp;&bull;&nbsp;
+  <a href="#-coding-profiles"><code>Codeforces</code></a> &nbsp;&bull;&nbsp;
   <a href="#-connect-with-me"><code>Connect</code></a>
 </p>
 
@@ -46,7 +45,7 @@
       <ul>
         <li>💻 <strong>Software &amp; Full-Stack Engineering:</strong> Designing end-to-end web and mobile applications using React, Next.js, Node.js, Express, MongoDB, Firebase, Supabase, and Kotlin.</li>
         <li>🧠 <strong>Generative AI &amp; RAG Systems:</strong> Building grounded Retrieval-Augmented Generation pipelines with semantic chunking, hybrid search (BM25 + dense embeddings), FAISS, and ChromaDB.</li>
-        <li>🧩 <strong>Problem Solving &amp; DSA:</strong> Practising Data Structures &amp; Algorithms regularly on <a href="https://leetcode.com/u/Chetansoni707/">LeetCode</a> to sharpen backend and algorithmic thinking.</li>
+        <li>🧩 <strong>Problem Solving &amp; DSA:</strong> Practising Data Structures &amp; Algorithms regularly on <a href="https://codeforces.com/profile/chetansoni707">Codeforces</a> to sharpen backend and algorithmic thinking.</li>
         <li>🌐 <strong>Open Source Contributor:</strong> Actively contributing bug fixes, features, and documentation across cloud-native, developer-tooling, and AI open-source projects.</li>
         <li>🚀 <strong>Product Mindset:</strong> Focused on turning ideas into reliable, real-world software that solves tangible user problems.</li>
       </ul>
@@ -190,7 +189,6 @@
         <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C"/>
         <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
         <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-        <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin"/>
         <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
         <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
       </p>
@@ -215,7 +213,6 @@
         <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
         <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
         <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=black" alt="Android Studio"/>
-        <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter Notebook"/>
       </p>
     </td>
     <td width="37%" align="center" valign="middle">
@@ -225,7 +222,7 @@
 </table>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,c,cpp,py,kotlin,html,css,react,nodejs,express,mongodb,firebase,supabase,git,github,vscode,androidstudio&perline=9&theme=dark" alt="Skill Icons Grid"/>
+  <img src="https://skillicons.dev/icons?i=js,c,cpp,py,html,css,react,nodejs,express,mongodb,firebase,supabase,git,github,vscode,androidstudio&perline=8&theme=dark" alt="Skill Icons Grid"/>
 </p>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="divider"/></p>
@@ -281,7 +278,7 @@
 
 ## 🌐 Open Source Contributions
 
-> **Meshery Contributor Certification** &mdash; *Awarded December 2026* &nbsp;|&nbsp; Active contributor across cloud-native, AI search, data visualization, and infrastructure automation repositories.
+> Active contributor across cloud-native, AI search, data visualization, and infrastructure automation repositories.
 
 | Project / Organization | Contribution Focus | Verified Pull Requests | Status |
 | :--- | :--- | :--- | :---: |
@@ -290,7 +287,6 @@
 | **HoloViz Panel** (`holoviz/panel`) | DeckGL source mapping order fix and Datashader documentation link repair | [`#9200`](https://github.com/holoviz/panel/pull/9200) [`#9185`](https://github.com/holoviz/panel/pull/9185) | **2 Merged** |
 | **Devicon** (`devicons/devicon`) | Added developer technology SVG icons (`pony`, `lean4`, `itchio`) | [`#2932`](https://github.com/devicons/devicon/pull/2932) [`#2930`](https://github.com/devicons/devicon/pull/2930) [`#2929`](https://github.com/devicons/devicon/pull/2929) | **3 Merged** |
 | **Repowise** (`repowise-dev/repowise`) | Python AST ingestion fix for `TYPE_CHECKING` type-guard branches | [`#6199`](https://github.com/repowise-dev/repowise/pull/6199) | **1 Merged** |
-| **Meshery** (`meshery/schemas`) | Schema catalog description enforcement and Python endpoint validation allow-list | [`#1434`](https://github.com/meshery/schemas/pull/1434) [`#1405`](https://github.com/meshery/schemas/pull/1405) | **2 Open** |
 | **Flagsmith** (`Flagsmith/flagsmith`) | Multivariate feature-state PATCH allocation handling and partial option updates | [`#9169`](https://github.com/Flagsmith/flagsmith/pull/9169) [`#9168`](https://github.com/Flagsmith/flagsmith/pull/9168) | **2 Open** |
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="divider"/></p>
@@ -298,14 +294,14 @@
 ## 🏆 Coding Profiles
 
 <p align="center">
-  <a href="https://leetcode.com/u/Chetansoni707/">
-    <img src="https://leetcard.jacoblin.cool/Chetansoni707?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="Chetan's LeetCode Stats" />
+  <a href="https://codeforces.com/profile/chetansoni707">
+    <img src="https://codeforces-readme-stats.vercel.app/api/card?username=chetansoni707&theme=tokyonight" alt="Chetan's Codeforces Stats" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://leetcode.com/u/Chetansoni707/">
-    <img src="https://img.shields.io/badge/LeetCode-Chetansoni707-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode Profile"/>
+  <a href="https://codeforces.com/profile/chetansoni707">
+    <img src="https://img.shields.io/badge/Codeforces-chetansoni707-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces Profile"/>
   </a>
 </p>
 
@@ -320,8 +316,8 @@
   <a href="https://www.linkedin.com/in/chetan-kumar-verma-073243382">
     <img src="https://img.shields.io/badge/LinkedIn-Chetan_Kumar_Verma-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="https://leetcode.com/u/Chetansoni707/">
-    <img src="https://img.shields.io/badge/LeetCode-Chetansoni707-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
+  <a href="https://codeforces.com/profile/chetansoni707">
+    <img src="https://img.shields.io/badge/Codeforces-chetansoni707-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"/>
   </a>
   <a href="mailto:chetansoni1569@gmail.com">
     <img src="https://img.shields.io/badge/Email-chetansoni1569%40gmail.com-A855F7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
